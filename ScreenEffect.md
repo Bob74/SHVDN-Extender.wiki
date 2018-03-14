@@ -1,5 +1,7 @@
-Use the name of this enum. ie: SwitchHudIn.ToString() 
-
+Use the name of this enum:
+```C#
+SwitchHudIn.ToString()
+```
  ---
  ```C#
     public enum ScreenEffect
