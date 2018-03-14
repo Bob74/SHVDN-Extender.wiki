@@ -1,4 +1,4 @@
-WIP
+Enum containing the different control's input groups.
 
 ---
 ```C#
