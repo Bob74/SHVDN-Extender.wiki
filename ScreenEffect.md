@@ -1,4 +1,4 @@
-Use the name of this enum:
+Use the name of these enums:
 ```C#
 SwitchHudIn.ToString()
 ```
