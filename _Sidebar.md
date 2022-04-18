@@ -7,7 +7,7 @@
   * [Phone](https://github.com/Bob74/SHVDN-Extender/wiki/Phone)
   * [Player](https://github.com/Bob74/SHVDN-Extender/wiki/Player)
   * [Script](https://github.com/Bob74/SHVDN-Extender/wiki/Script)
-  * [UI](https://github.com/Bob74/SHVDN-Extender/wiki/Camera)
+  * [UI](https://github.com/Bob74/SHVDN-Extender/wiki/UI)
   * [Vehicle](https://github.com/Bob74/SHVDN-Extender/wiki/Vehicle)
   * [Wheel](https://github.com/Bob74/SHVDN-Extender/wiki/Wheel)
   * [World](https://github.com/Bob74/SHVDN-Extender/wiki/World)
